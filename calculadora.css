@@ -1,0 +1,161 @@
+body {
+  background-color: #030818;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.calculadora {
+  background-color: #1c1f3a;
+  padding: 20px;
+  border-radius: 25px;
+  width: 100%; 
+  max-width: 350px; 
+  box-shadow: 0 0 25px #ffffff;
+  text-align: center;
+}
+
+.calculadora h1 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+#visor {
+  width: 100%;
+  height: 55px;
+  font-size: 28px;
+  text-align: right;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  box-sizing: border-box;
+  background-color: #222;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.teclados { /* Alterado de .teclado para .teclados */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  height: 60px;
+  font-size: 22px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer; 
+  justify-content: center;
+  align-items: center;
+}
+
+
+.porcentagem {
+    background-color: rgba(195, 0, 255, 0.404);
+    color:black; 
+}
+
+
+.operador {
+  background-color: rgb(56, 4, 56);
+  color: rgb(255, 255, 255);
+}
+
+.limpar {
+  background-color: #5f004b7a;
+  color: white;
+}
+
+.igual {
+  background-color: #3a005c;
+  color: rgb(255, 255, 255);
+}
+
+.zero {
+  grid-column: span 2;
+  border-radius: 30px;
+}
+
+.grande {
+  grid-column: span 4;
+  border-radius: 15px;
+  height: 60px;
+}
+
+.btn-historico {
+  margin-top: 15px;
+  background: #3a005c;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 15px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 350px;
+}
+
+
+.historico {
+  margin-top: 10px;
+  background: #0d0d0d;
+  padding: 15px;
+  border-radius: 15px;
+  max-width: 350px;
+  color: white;
+}
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.btn-tema {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+.btn-tema:hover {
+  transform: rotate(20deg);
+}
+
+
+.light-mode {
+  background-color: #f2f2f2;
+}
+.light-mode .calculadora {
+  background-color: #ffffff;
+}
+.light-mode #visor {
+  background-color: #e6e6e6;
+  color: black;
+}
+.light-mode .historico {
+  background-color: #ffffff;
+  color: black;
+}
+
+.light-mode .btn-historico{
+  background: #d9d9d9;
+  color: black;
+}
+
+.light-mode .btn-tema {
+  color: black;
+}
+
+#cientifico {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
